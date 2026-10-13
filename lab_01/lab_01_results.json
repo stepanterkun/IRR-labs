@@ -1,0 +1,80 @@
+{
+  "student": "Теркун Степан Анатольевич",
+  "group": "ИНФА-231",
+  "variant": 11,
+  "corpus_source": "books.toscrape.com",
+  "corpus_total": 1000,
+  "sample_size": 500,
+  "random_state": 111,
+  "min_len": 2,
+  "vocabulary_size": 13108,
+  "build_time_seconds": 0.06413087200007794,
+  "query": "magic world",
+  "query_terms": [
+    "magic",
+    "world"
+  ],
+  "main_operator": "AND",
+  "and_results_count": 6,
+  "and_time_seconds": 4.4199999820193625e-06,
+  "or_results_count": 178,
+  "or_time_seconds": 1.0920500017164159e-05,
+  "linear_search_time_seconds": 0.039442186500082244,
+  "index_speedup": 17891.66913279509,
+  "vocabulary_by_min_len": {
+    "1": 13133,
+    "2": 13108,
+    "3": 12986,
+    "4": 12549,
+    "5": 11402
+  },
+  "vocabulary_by_corpus_size": {
+    "100": 4984,
+    "250": 8710,
+    "500": 13108
+  },
+  "results": [
+    {
+      "doc_id": 0,
+      "source_id": 847,
+      "title": "Eragon (The Inheritance Cycle #1)",
+      "genre": "",
+      "price": 43.87
+    },
+    {
+      "doc_id": 61,
+      "source_id": 900,
+      "title": "Fruits Basket, Vol. 2 (Fruits Basket #2)",
+      "genre": "",
+      "price": 11.64
+    },
+    {
+      "doc_id": 157,
+      "source_id": 926,
+      "title": "The Name of the Wind (The Kingkiller Chronicle #1)",
+      "genre": "",
+      "price": 50.59
+    },
+    {
+      "doc_id": 222,
+      "source_id": 716,
+      "title": "The Tipping Point: How Little Things Can Make a Big Difference",
+      "genre": "",
+      "price": 10.02
+    },
+    {
+      "doc_id": 225,
+      "source_id": 806,
+      "title": "Midnight Riot (Peter Grant/ Rivers of London - books #1)",
+      "genre": "",
+      "price": 55.46
+    },
+    {
+      "doc_id": 253,
+      "source_id": 75,
+      "title": "Security",
+      "genre": "",
+      "price": 39.25
+    }
+  ]
+}
